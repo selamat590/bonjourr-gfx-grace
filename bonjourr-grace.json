@@ -1,0 +1,287 @@
+{
+  "about": {
+    "browser": "chrome",
+    "version": "21.1.0"
+  },
+  "showall": true,
+  "lang": "id",
+  "dark": "enable",
+  "favicon": "",
+  "tabtitle": "New Tab",
+  "greeting": "Kaysan",
+  "pagegap": 0.5,
+  "pagewidth": 1100,
+  "time": true,
+  "main": true,
+  "dateformat": "auto",
+  "quicklinks": true,
+  "textShadow": 0,
+  "announcements": "major",
+  "review": -1,
+  "css": ".clock-date, #credit, #credit a { \n\tcolor: #00d8f3;\n\tposition: absolute;\n\twidth: 200px;\n\tright: 570px;\n\ttop: 90px\n\t}\n.digital {\n\tposition: absolute;\n color: #fdf800;\n\twidth: 250px;\n  left: -755px;\n\t\ttop: 10px;\n text-shadow: 5px 5px #00d8f3;\n\tfont-size: 60px\n}\n#searchbar {\n\tposition: absolute;\n\ttop: -50px;\n\tleft: 10px;\n\tbackground-color: #0000009A\n}\n#searchbar-wrapper{\n\tposition: absolute;\n\ttop: -40px;\n\tleft: 130px;\n}\n#notes_container {\n\tposition: absolute;\n\tleft: 8000px\n}\n\n#sb-suggestions{\n\tposition: absolute;\n\ttop: -10px;\n\tleft: 130px;\n}\n\n#greetings {\n\tposition: absolute;\n text-shadow: none;\n text-shadow: 2px 2px #F5F5F7;\n padding: 1px 10px ;\n color: #00d8f3;\n\tright: -409px;\n\ttop: -90px;\n\twidth: 500px\n}\n#weather {\n\tposition: absolute;\n\tfont-size: 10px;\n\twidth: 450px;\n\tright: 340px;\n\ttop: -23px;\n\tcolor:  #00d8f3\n}\n#quicklinks, a {\n\tposition: absolute;\n\ttop: 30px\n}\n #interface, #linkblocks.text {\n\n\t}\n\t#quote {\n\t\tposition: absolute;\n\t\ttop: 520px;\n\t\tleft: -230px;\n\t\twidth: 400px\n\t}\n\n\n\t#linksphickb{\n\t\t\t\tposition: absolute;\n\t\ttop: -380px;\n\t\tleft: 680px\n\t}\n\t#linksndndeh {\n\t\t\t\t\t\tposition: absolute;\n\t\ttop: -310px;\n\t\tleft: 680px\n\t}\n\n\t#linksjcrnob{\n\t\tposition: absolute;\n\t\ttop: -235px;\n\t\tleft: 680px\n\t}\n\t\t#linksjreaee{\n\t\tposition: absolute;\n\t\ttop: -170px;\n\t\tleft: 680px\n\t}\n\t#linksgjbfca {\n\t\tposition: absolute;\n\t\ttop: -100px;\n\t\tleft: 680px;\n\t}\n",
+  "hide": {
+    "clock": false,
+    "date": false,
+    "greetings": false,
+    "settingsicon": true,
+    "weatherdesc": true,
+    "weathericon": false
+  },
+  "clock": {
+    "size": 0.375,
+    "ampm": false,
+    "analog": false,
+    "seconds": false,
+    "ampmlabel": false,
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "linkstyle": "large",
+  "linktitles": false,
+  "linkbackgrounds": false,
+  "linknewtab": false,
+  "linksrow": "3",
+  "linkgroups": {
+    "on": true,
+    "selected": "",
+    "groups": [
+      ""
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "files",
+    "fadein": 600,
+    "blur": 0,
+    "bright": 0.56,
+    "frequency": "tabs",
+    "color": "#185A63",
+    "urls": "",
+    "images": "unsplash-images-collections",
+    "videos": "bonjourr-videos-daylight",
+    "queries": {
+      "pixabay-videos-search": "milky way",
+      "unsplash-images-collections": "He87uFs-2zg"
+    },
+    "texture": {
+      "type": "none"
+    }
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "roman",
+    "hands": "modern",
+    "shape": "round",
+    "border": "#ffff",
+    "background": "#fff2"
+  },
+  "weather": {
+    "city": "bhubaneswar",
+    "unit": "metric",
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "auto",
+    "temperature": "both",
+    "geolocation": "off",
+    "ccode": "IN",
+    "fcHigh": 31,
+    "fcLast": 1699371000,
+    "lastCall": 1699347537,
+    "lastState": {
+      "description": "haze",
+      "feels_like": 31.93,
+      "icon_id": 721,
+      "sunrise": 1699316464,
+      "sunset": 1699357174,
+      "temp": 32.12,
+      "temp_max": 32.12
+    }
+  },
+  "notes": {
+    "on": true,
+    "background": "#fff0",
+    "width": 40,
+    "opacity": 0.1,
+    "align": "left",
+    "text": ""
+  },
+  "searchbar": {
+    "on": true,
+    "background": "#fff0",
+    "width": 28,
+    "opacity": 0.1,
+    "newtab": false,
+    "suggestions": true,
+    "engine": "google",
+    "request": "",
+    "placeholder": "Google"
+  },
+  "quotes": {
+    "on": true,
+    "type": "user",
+    "frequency": "tabs",
+    "author": true,
+    "last": 1756203290993,
+    "userlist": ",Monkey D. Luffy (One Piece): \"Aku tidak ingin menaklukkan apa pun. Aku hanya berpikir bahwa laut paling bebas adalah orang yang menjadi Raja Bajak Laut.\"\n,Roronoa Zoro (One Piece): \"Jika aku gagal di sini, itu berarti itu hanya sejauh itu kemampuanku.\"\n,Eren Yeager (Attack on Titan): \"Jika kamu menang, kamu hidup. Jika kamu kalah, kamu mati. Jika kamu tidak mau bertarung, kamu tidak bisa menang.\"\n,Levi Ackerman (Attack on Titan): \"Kamu tidak bisa mengubah apa pun jika kamu tidak bisa mengubah dirimu sendiri.\"\n,Izuku Midoriya (My Hero Academia): \"Jangan menyerah! Tetaplah berdiri! Karena itulah yang dilakukan pahlawan!\"\n,All Might (My Hero Academia): \"Pahlawan sejati tidak pernah menyerang untuk membunuh. Mereka bertarung untuk menyelamatkan orang!\"\n,Shoto Todoroki (My Hero Academia): \"Kekuatanmu adalah milikmu sendiri. Bukan milik ibumu, atau milik ayahmu.\"\n,Gon Freecss (Hunter x Hunter): \"Aku tidak perlu berpikir untuk tidak menyerah. Karena menyerah bahkan tidak terpikir olehku.\"\n,Killua Zoldyck (Hunter x Hunter): \"Gon, kamu terang. Jadi jika aku berada di sampingmu, mungkin aku juga bisa melihat dalam gelap.\"\n,Edward Elric (Fullmetal Alchemist): \"Seseorang tidak bisa mendapatkan apa pun tanpa mengorbankan sesuatu yang setara. Itu adalah hukum Equivalent Exchange.\"\n,Roy Mustang (Fullmetal Alchemist): \"Seorang pemimpin tidak bisa memimpin dari belakang. Dia harus maju dan menunjukkan jalan.\"\n,Ken Kaneki (Tokyo Ghoul) - Kecuali, tapi terlalu bagus untuk dilewatkan: \"Bukan dunia yang rusak, melainkan kamu yang rusak. Tapi jangan khawatir, aku akan memperbaiki kamu.\"\n,Light Yagami (Death Note): \"Aku akan menjadi Tuhan dari dunia baru ini.\"\n,L (Death Note): \"Tidak ada yang pernah menang atau kalah sampai permainan berakhir.\"\n,Kamina (Tengen Toppa Gurren Lagann): \"Percayalah pada diriku yang percaya padamu!\"\n,Simon (Tengen Toppa Gurren Lagann): \"Kekuatanmu adalah kekuatan untuk menggali! Menggali jalan menuju masa depan! Itu adalah kekuatan Gurren Lagann!\"\n,Guts (Berserk): \"Bergeraklah! Bahkan jika kamu harus merangkak, teruslah bergerak maju!\"\n,Spike Spiegel (Cowboy Bebop): \"Aku tidak takut mati. Aku hanya takut hidup tanpa tujuan.\"\n,Koyomi Araragi (Monogatari Series): \"Menyelamatkan seseorang berarti kamu tidak bisa menyelamatkan yang lain. Itu adalah kebenaran yang kejam dari dunia ini.\"\n,Homura Akemi (Puella Magi Madoka Magica): \"Aku akan mengulanginya berapa pun yang dibutuhkan. Berapa ratus, berapa ribu kali... sampai aku menyelamatkanmu.\"\n,Yami Sukehiro (Black Clover): \"Tidak peduli seberapa kuat musuhmu, jangan pernah lupa untuk tersenyum. Tunjukkan pada mereka gigimu!\"\n,Asta (Black Clover): \"Aku belum pernah menyerah seumur hidupku! Aku akan menjadi Raja Penyihir!\"\n,Erwin Smith (Attack on Titan): \"Kematian seseorang hanya memiliki makna bagi mereka yang masih hidup.\"\n,Itachi Uchiha (Naruto) - Kecuali, tapi sangat ikonik: \"Orang hidup dengan keyakinan mereka sendiri. Itulah kekuatan sejati.\"\n,Violet Evergarden (Violet Evergarden): \"Aku akhirnya mulai memahami arti dari 'Aku mencintaimu'.\"\n,Senku Ishigami (Dr. Stone): \"Satu pikiran cerdas dapat mengubah dunia! Itulah kekuatan sains!\"\n"
+  },
+  "font": {
+    "size": "15",
+    "family": "Orbitron",
+    "system": false,
+    "weightlist": [],
+    "weight": "600"
+  },
+  "supporters": {
+    "enabled": true,
+    "closed": true,
+    "month": 8
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "double": {
+        "grid": [
+          [
+            "time",
+            "quicklinks"
+          ],
+          [
+            "main",
+            "quicklinks"
+          ],
+          [
+            "quotes",
+            "quicklinks"
+          ]
+        ],
+        "items": {
+          "time": {
+            "text": "left",
+            "box": "center baseline"
+          },
+          "main": {
+            "text": "left",
+            "box": "center baseline"
+          },
+          "quicklinks": {
+            "text": "right",
+            "box": "center end"
+          },
+          "notes": {
+            "text": "",
+            "box": "center baseline"
+          },
+          "searchbar": {
+            "text": "",
+            "box": "center baseline"
+          },
+          "quotes": {
+            "text": "left",
+            "box": "center baseline"
+          }
+        }
+      },
+      "single": {
+        "grid": [
+          [
+            "time"
+          ],
+          [
+            "main"
+          ],
+          [
+            "searchbar"
+          ],
+          [
+            "notes"
+          ],
+          [
+            "quotes"
+          ],
+          [
+            "quicklinks"
+          ]
+        ],
+        "items": {
+          "time": {
+            "text": "",
+            "box": ""
+          },
+          "quicklinks": {
+            "text": "center",
+            "box": "center"
+          },
+          "notes": {
+            "text": "",
+            "box": ""
+          },
+          "searchbar": {
+            "text": "",
+            "box": ""
+          }
+        }
+      },
+      "triple": {
+        "grid": [
+          [
+            ".",
+            "time",
+            "."
+          ],
+          [
+            ".",
+            "main",
+            "."
+          ],
+          [
+            ".",
+            "notes",
+            "."
+          ],
+          [
+            ".",
+            "quicklinks",
+            "."
+          ]
+        ],
+        "items": {}
+      }
+    }
+  },
+  "linksgjbfca": {
+    "_id": "linksgjbfca",
+    "order": 0,
+    "parent": "",
+    "title": "yt musik",
+    "url": "https://music.youtube.com"
+  },
+  "linksjcrnob": {
+    "_id": "linksjcrnob",
+    "order": 3,
+    "parent": "",
+    "title": "github",
+    "url": "https://github.com"
+  },
+  "linksjreaee": {
+    "_id": "linksjreaee",
+    "order": 1,
+    "parent": "",
+    "title": "youtube",
+    "url": "https://youtube.com"
+  },
+  "linksndndeh": {
+    "_id": "linksndndeh",
+    "order": 2,
+    "parent": "",
+    "title": "wa",
+    "url": "https://web.whatsapp.com"
+  },
+  "linksphickb": {
+    "_id": "linksphickb",
+    "order": 4,
+    "parent": "",
+    "title": "pinterest",
+    "url": "https://pinterest.com"
+  }
+}
